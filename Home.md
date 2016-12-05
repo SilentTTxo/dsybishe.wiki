@@ -1,3 +1,4 @@
+## 用户相关接口
 ### /api/user/login
 ***
 #### 接受参数
@@ -44,5 +45,25 @@ http://cvm.silenttt.top:8080/homemaking/api/user/regist?username=TT&password=a13
 返回：
 
 {"msg":"用户名已存在","code":0}
+
+***
+### /api/user/getAll
+***
+#### 接受参数
+|参数类型|参数名|
+|------:|:-----|
+***
+#### 返回数据格式
+* code ：0：失败 1：成功
+* user ：用户json数组。
+
+***
+请求：
+
+http://cvm.silenttt.top:8080/homemaking/api/user/getAll
+
+返回：
+
+{"code":1,"user":[{"password":"a132132","img":"https://pic2.zhimg.com/7549aca1e238c450bbf75063f3a295dd_im.png","money":0,"id":2,"power":-1,"username":"TT"}]}
 
 ***
