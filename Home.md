@@ -1,6 +1,8 @@
 ## 用户相关接口
 ### /api/user/login
 ***
+登陆
+***
 #### 接受参数
 |参数类型|参数名|
 |------:|:-----|
@@ -26,6 +28,8 @@ http://cvm.silenttt.top:8080/homemaking/api/user/login?username=TT&password=a132
 
 ### /api/user/regist
 ***
+注册
+***
 #### 接受参数
 |参数类型|参数名|
 |------:|:-----|
@@ -49,6 +53,8 @@ http://cvm.silenttt.top:8080/homemaking/api/user/regist?username=TT&password=a13
 ***
 ### /api/user/getAll
 ***
+获取所有用户
+***
 #### 接受参数
 |参数类型|参数名|
 |------:|:-----|
@@ -65,5 +71,29 @@ http://cvm.silenttt.top:8080/homemaking/api/user/getAll
 返回：
 
 {"code":1,"user":[{"password":"a132132","img":"https://pic2.zhimg.com/7549aca1e238c450bbf75063f3a295dd_im.png","money":0,"id":2,"power":-1,"username":"TT"}]}
+
+***
+## 商品相关接口
+### /api/goods/getAll
+***
+获取所有商品
+***
+#### 接受参数
+|参数类型|参数名|
+|------:|:-----|
+***
+#### 返回数据格式
+* code ：0：失败 1：成功
+* goods ：商品数组。
+
+***
+eg:
+请求：
+
+http://cvm.silenttt.top:8080/homemaking/api/goods/getAll
+
+返回：  
+
+{"code":1,"goods":[{"img":"xxx","des":"又香又甜","isSell":0,"price":2,"name":"西瓜","id":1}]}
 
 ***
