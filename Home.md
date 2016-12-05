@@ -97,3 +97,55 @@ http://cvm.silenttt.top:8080/homemaking/api/goods/getAll
 {"code":1,"goods":[{"img":"xxx","des":"又香又甜","isSell":0,"price":2,"name":"西瓜","id":1}]}
 
 ***
+### /api/goods/searchByName（bug）
+***
+按商品名字关键字查询
+***
+#### 接受参数
+|参数类型|参数名|
+|------:|:-----|
+|String|name|
+***
+#### 返回数据格式
+* code ：0：失败 1：成功
+* goods ：商品数组。
+
+***
+eg:
+请求：
+
+http://cvm.silenttt.top:8080/homemaking/api/goods/searchByName?name= 西
+
+返回：  
+
+{"code":1,"goods":[{"img":"xxx","des":"又香又甜","isSell":0,"price":2,"name":"西瓜","id":1}]}
+
+***
+### /api/goods/add
+***
+新增商品
+***
+#### 接受参数
+|参数类型|参数名|
+|------:|:-----|
+|String|name|
+|String|price|
+|String|des|
+|String|img|
+|int|isSell|
+***
+isSell：0：未上架 1：上架
+#### 返回数据格式
+* code ：0：失败 1：成功
+
+***
+eg:
+请求：
+
+http://cvm.silenttt.top:8080/homemaking/api/goods/add?name=西瓜&price=2.50&img=xxx&des=又香又甜&isSell=0
+
+返回：  
+
+{"code":1}
+
+***
