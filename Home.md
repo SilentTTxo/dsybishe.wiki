@@ -14,8 +14,11 @@
 ***
 eg:
 请求：
-http://cvm.silenttt.top:8080/homemaking/api/user/login?username=TT&password=a132132
-返回：
+
+http://cvm.silenttt.top:8080/homemaking/api/user/login?username=TT&password=a132132  
+
+返回：  
+
 {"msg":"登录成功","code":1,"userid":2}
 
 ***
@@ -35,8 +38,11 @@ http://cvm.silenttt.top:8080/homemaking/api/user/login?username=TT&password=a132
 
 ***
 请求：
+
 http://cvm.silenttt.top:8080/homemaking/api/user/regist?username=TT&password=a132132&img=https://pic2.zhimg.com/c323c1114d5b75bd021c326a34d09d01_xl.jpg
+
 返回：
+
 {"msg":"用户名已存在","code":0}
 
 ***
