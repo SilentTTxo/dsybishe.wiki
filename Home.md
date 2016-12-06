@@ -217,6 +217,32 @@ http://cvm.silenttt.top:80800/homemaking/api/goodsOrder/getUserOrder
 {"code":1,"goods":[{"uid":2,"price":2.5,"goods":1,"id":2,"state":0,"sumprice":10,"ordertype":"充钱"}]}
 
 ***
+### /api/goodsOrder/addByUser
+***
+登陆
+***
+#### 接受参数
+|参数类型|参数名|
+|------:|:-----|
+|String|orderType|
+|double|price|
+|int|sum|
+|int|goods|
+***
+#### 返回数据格式
+* code ：0：失败 1：成功
+
+***
+eg:
+请求：
+
+http://cvm.silenttt.top:80800/homemaking/api/goodsOrder/addByUser?orderType=充钱&price=2.5&sum=10&goods=1
+
+返回：  
+
+{"code":1}
+
+***
 ## 通用接口
 ### /api/picUpload
 ***
