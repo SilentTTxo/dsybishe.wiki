@@ -193,6 +193,30 @@ http://cvm.silenttt.top:8080/homemaking/api/goods/getType
 {"types":[{"id":0,"type":"小时工"}],"code":1}
 
 ***
+## 订单相关接口
+### /api/goodsOrder/getUserOrder
+***
+登陆
+***
+#### 接受参数
+|参数类型|参数名|
+|------:|:-----|
+***
+#### 返回数据格式
+* code ：0：失败 1：成功
+* goods ： 订单列表
+
+***
+eg:
+请求：
+
+http://cvm.silenttt.top:80800/homemaking/api/goodsOrder/getUserOrder
+
+返回：  
+
+{"code":1,"goods":[{"uid":2,"price":2.5,"goods":1,"id":2,"state":0,"sumprice":10,"ordertype":"充钱"}]}
+
+***
 ## 通用接口
 ### /api/picUpload
 ***
