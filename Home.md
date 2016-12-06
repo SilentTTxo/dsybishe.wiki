@@ -170,3 +170,52 @@ http://cvm.silenttt.top:8080/homemaking/api/goods/searchByType?type=小时工
 {"code":1,"goods":[{"img":"xxx","address":"重庆市江北区","des":"又香又甜","isSell":0,"price":2.5,"sex":"女","name":"将哥","id":1,"goodstype":"小时工","age":22}]}
 
 ***
+### /api/goods/getType
+***
+获取商品类别列表
+***
+#### 接受参数
+|参数类型|参数名|
+|------:|:-----|
+***
+#### 返回数据格式
+* code ：0：失败 1：成功
+* type ：列表数组。
+
+***
+eg:
+请求：
+
+http://cvm.silenttt.top:8080/homemaking/api/goods/getType
+
+返回：  
+
+{"types":[{"id":0,"type":"小时工"}],"code":1}
+
+***
+## 通用接口
+### /api/picUpload
+***
+上传文件
+***
+#### 接受参数
+|参数类型|参数名|
+|------:|:-----|
+|file|文件|
+***
+#### 返回数据格式
+* fileUrl ：文件地址（相对地址）。
+
+***
+eg:
+请求：
+
+http://cvm.silenttt.top:8080/homemaking/api/picUpload
+
+返回：  
+
+{
+  "fileUrl": "/homemaking/upload/Desert.jpg"
+}
+
+***
