@@ -97,7 +97,7 @@ http://cvm.silenttt.top:8080/homemaking/api/goods/getAll
 {"code":1,"goods":[{"img":"xxx","des":"又香又甜","isSell":0,"price":2,"name":"西瓜","id":1}]}
 
 ***
-### /api/goods/searchByName（bug）
+### /api/goods/searchByName
 ***
 按商品名字关键字查询
 ***
@@ -144,5 +144,29 @@ http://cvm.silenttt.top:8080/homemaking/api/goods/isSell?id=1&isSell=1
 返回：  
 
 {"code":1}
+
+***
+### /api/goods/searchByType
+***
+按照商品类别查询
+***
+#### 接受参数
+|参数类型|参数名|
+|------:|:-----|
+|String|type|
+***
+#### 返回数据格式
+* code ：0：失败 1：成功
+* goods ：商品数组。
+
+***
+eg:
+请求：
+
+http://cvm.silenttt.top:8080/homemaking/api/goods/searchByType?type=小时工
+
+返回：  
+
+{"code":1,"goods":[{"img":"xxx","address":"重庆市江北区","des":"又香又甜","isSell":0,"price":2.5,"sex":"女","name":"将哥","id":1,"goodstype":"小时工","age":22}]}
 
 ***
