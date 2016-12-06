@@ -196,7 +196,7 @@ http://cvm.silenttt.top:8080/homemaking/api/goods/getType
 ## 订单相关接口
 ### /api/goodsOrder/getUserOrder
 ***
-登陆
+返回用户订单
 ***
 #### 接受参数
 |参数类型|参数名|
@@ -219,7 +219,7 @@ http://cvm.silenttt.top:80800/homemaking/api/goodsOrder/getUserOrder
 ***
 ### /api/goodsOrder/addByUser
 ***
-登陆
+用户新增订单
 ***
 #### 接受参数
 |参数类型|参数名|
